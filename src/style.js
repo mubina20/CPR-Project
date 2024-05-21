@@ -1,5 +1,6 @@
 import styled from "styled-components";
 import ecgImg from './assets/ecg-img.png'
+import bgImg from "./assets/bg-img.png"
 
 export const HomeContainer = styled.div`
     background: url(${ecgImg}) 0px 0px / 100% 100% no-repeat;
@@ -31,7 +32,7 @@ export const Img = styled.img`
 `
 
 export const HomeButton = styled.img`
-margin-top: 100px;
+    margin-top: 100px;
     width: 250px;
     height: 250px;
     cursor: pointer;
@@ -49,3 +50,175 @@ export const HomeH1 = styled.h1`
     font-size: ${(props) => props.$big ? "270px" : "150px"};
     line-height: 0px;
 `
+
+export const HeaderContainer = styled.div`
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 90px;
+    background: linear-gradient(90deg, #00DA74 0%, #00D573 27.6%, #00C972 56.1%, #00B470 85%, #00A76F 100%);
+    display: flex;
+    align-items: center;
+    color: #fff;
+    justify-content: space-between;
+`
+
+export const HeaderLeft = styled.div`
+    margin-left: 50px;
+`
+
+export const HeaderLeftBox = styled.div`
+    width: 164.061px;
+    height: 48.937px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    color: #00DA74;
+    font-family: Inter;
+    font-size: 29px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+
+`
+
+export const HeaderRight = styled.div`
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    z-index: 11;
+    margin-right: 65px;
+`
+
+export const HeaderRightText = styled.div`
+    font-size: ${(props) => props.$big ? "32px" : "18px"};
+    font-weight: 700;
+    font-style: normal;
+    font-family: Inter;
+`
+
+export const MethodsContainer = styled.div`
+    background: url(${bgImg}) 0px 0px / 100% 100% no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+`
+
+export const LearningMethodText = styled.div`
+    background-color: #fff;
+    width: 400px;
+    height: 105.475px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    color: #4D4D4D;
+    font-family: Inter;
+    font-size: 62px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+`
+
+export const MethodsCardContainer = styled.div`
+    display: flex;
+    gap: 100px;
+`
+
+export const MethodsCardImgBg = styled.div`
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #00c9729e;
+    z-index: 122;
+    top: 0;
+    display: none;
+`;
+export const MethodsCardBottomBox = styled.div`
+    position: absolute;
+    width: 100%;
+    height: 118px;
+    background: #B4B4B4;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFF;
+    font-family: Inter;
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    z-index: 125;
+`
+export const MethodsCard = styled.div`
+    position: relative;
+    width: 605px;
+    height: 616px;
+    opacity: 0.7;
+    border-radius: 60px;
+    overflow: hidden;
+
+    &:hover ${MethodsCardImgBg} {
+        display: flex;
+        cursor: pointer;
+    }
+    &:hover ${MethodsCardBottomBox} {
+        background: #00DA74;
+        cursor: pointer;
+    }
+`
+
+// Video Training
+export const VideoTrainingCardsContainer = styled.div`
+    /* background: #000; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px; 
+`
+
+export const VideoTrainingCard = styled.div`
+    position: relative;
+    width: 450px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+`
+
+export const VideoTrainingCardTitle = styled.div`
+    position: absolute;
+    width: 240px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #646464;
+    font-family: Inter;
+    font-size: 58.286px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+`
+
+export const CardImg = styled.img`
+    width: 100%;
+    transition: transform 0.3s ease;
+    &:hover {
+        content: url(${props => props.hoverSrc});
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+    &:hover + ${VideoTrainingCardTitle} {
+        color: #fff;
+        cursor: pointer;
+    }
+`
+
