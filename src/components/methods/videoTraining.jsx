@@ -1,6 +1,6 @@
 import React from 'react'
 import { CardImg, HeaderContainer, HeaderLeft, HeaderLeftBox, HeaderRight, HeaderRightText, MethodsCardContainer, MethodsContainer, VideoTrainingCard, VideoTrainingCardsContainer, VideoTrainingCardTitle } from '../../style'
-import Footer from '../footer/footer'
+import Footer from '../footer/footer1'
 import videoTrainingImg1 from '../../assets/video-training1.svg'
 import videoTrainingImg2 from '../../assets/video-training2.svg'
 import videoTrainingImg3 from '../../assets/video-training3.svg'
@@ -13,6 +13,7 @@ import videoTrainingImg3_1 from '../../assets/video-training3-1.svg'
 import videoTrainingImg4_1 from '../../assets/video-training4-1.svg'
 import videoTrainingImg5_1 from '../../assets/video-training5-1.svg'
 import videoTrainingImg6_1 from '../../assets/video-training6-1.svg'
+import Footer2 from '../footer/footer2'
 
 function VideoTraining() {
     return (
@@ -54,7 +55,7 @@ function VideoTraining() {
                     <VideoTrainingCardTitle>자동심장 충격기</VideoTrainingCardTitle>
                 </VideoTrainingCard>
             </VideoTrainingCardsContainer>
-            <Footer />
+            <Footer2 />
         </MethodsContainer>
     )
 }

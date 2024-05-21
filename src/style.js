@@ -19,15 +19,20 @@ export const FooterContainer = styled.div`
     margin: 0 50px;
     justify-content: space-between;
     align-items: center;
-    img{
+    .left-img{
         margin: 0 50px;
     }
+`
+
+export const FooterRight = styled.div`
+    display: flex;
+    gap: 50px;
+    margin: 0 50px;
 `
 
 export const Img = styled.img`
     width: 134px;
     height: 134px;
-    margin: 0 50px;
     cursor: pointer;
 `
 
@@ -175,9 +180,7 @@ export const MethodsCard = styled.div`
     }
 `
 
-// Video Training
 export const VideoTrainingCardsContainer = styled.div`
-    /* background: #000; */
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 60px; 
@@ -221,4 +224,80 @@ export const CardImg = styled.img`
         cursor: pointer;
     }
 `
+
+export const ExperientialTrainingCardTop = styled.div`
+    width: 100%;
+    height: 230px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+`
+
+export const ExperientialTrainingCardTopLevel = styled.div`
+    color: #00DA74;
+    font-family: Inter;
+    font-size: 4.7rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+`
+
+export const ExperientialTrainingCardTopP = styled.div`
+    color: #646464;
+    font-family: Inter;
+    font-size: 2.5rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+`
+
+export const ExperientialTrainingCard = styled.div`
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #ccc;
+    border-radius: 60px;
+    width: 700px; 
+    height: 1000px; 
+    overflow: hidden;
+
+    &:hover {
+        border: 5px solid #00DA74;
+        cursor: pointer;
+    }
+    &:hover ${ExperientialTrainingCardTop} {
+        background: #00DA74;
+    }
+    &:hover ${ExperientialTrainingCardTopLevel} {
+        color: #fff;
+    }
+    &:hover ${ExperientialTrainingCardTopP} {
+        color: #fff;
+    }
+`
+
+export const FaceImg = styled.img`
+    width: 450px;
+    height: 450px;
+    position: absolute;
+    bottom: 170px;
+`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { useNavigate  } from 'react-router-dom'
 import { H1Container, HomeButton, HomeContainer, HomeH1 } from '../../style'
-import Footer from '../footer/footer'
+import Footer from '../footer/footer1'
 import homeBtn1 from '../../assets/home-btn1.png'
 import homeBtn2 from '../../assets/home-btn2.png'
 
