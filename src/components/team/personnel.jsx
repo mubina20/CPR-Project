@@ -18,6 +18,8 @@ function Personnel() {
             <HeaderContainer>
                 <HeaderLeft>
                     <HeaderLeftBox>체험훈련</HeaderLeftBox>
+                    <HeaderLeftBox>Level 3</HeaderLeftBox>
+                    <HeaderLeftBox $this>개별훈련</HeaderLeftBox>
                 </HeaderLeft>
                 <HeaderRight>
                     <HeaderRightText>CHANGJOIN</HeaderRightText>

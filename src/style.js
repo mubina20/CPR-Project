@@ -30,6 +30,60 @@ export const FooterRight = styled.div`
     margin: 0 50px;
 `
 
+export const FooterCenter = styled.div`
+    margin-right: -400px;
+    display: flex;
+    gap: 60px;
+`
+
+export const FooterCenterBtn1 = styled.div`
+    width: 230px;
+    height: 75px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #FFAB0F 0%, #FFA610 30.5%, #FF9A15 62%, #FF851E 94%, #FF8120 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px 0 40px;
+    cursor: pointer;
+
+    color: #FFF;
+    font-family: Inter;
+    font-size: 36.9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    img{
+        width: 21.6px;
+        height: 35.2px;
+    }
+`
+
+export const FooterCenterBtn2 = styled.div`
+    width: 230px;
+    height: 75px;
+    border-radius: 50px;
+    /* background: linear-gradient(276deg, #fff 36.41%, #e7e8e9 88%); */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px 0 40px;
+    cursor: pointer;
+
+    color: #B3B3B3;
+    font-family: Inter;
+    font-size: 37.084px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    img{
+        width: 21.6px;
+        height: 35.2px;
+    }
+`
+
 export const Img = styled.img`
     width: 134px;
     height: 134px;
@@ -60,7 +114,7 @@ export const HeaderContainer = styled.div`
     position: fixed;
     top: 0;
     width: 100%;
-    height: 90px;
+    height: 130px;
     background: linear-gradient(90deg, #00DA74 0%, #00D573 27.6%, #00C972 56.1%, #00B470 85%, #00A76F 100%);
     display: flex;
     align-items: center;
@@ -70,19 +124,22 @@ export const HeaderContainer = styled.div`
 
 export const HeaderLeft = styled.div`
     margin-left: 50px;
+    display: flex;
+    gap: 30px;
 `
 
 export const HeaderLeftBox = styled.div`
-    width: 164.061px;
-    height: 48.937px;
-    background: #fff;
+    width: 180px;
+    height: 70px;
+    background: ${(props) => props.$this ? "#fff" : "transparent"};
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 7px;
-    color: #00DA74;
+    color: ${(props) => props.$this ? "#00DA74" : "#fff"};
+    border: 1px solid #fff;
     font-family: Inter;
-    font-size: 29px;
+    font-size: 33px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -99,7 +156,7 @@ export const HeaderRight = styled.div`
 `
 
 export const HeaderRightText = styled.div`
-    font-size: ${(props) => props.$big ? "32px" : "18px"};
+    font-size: ${(props) => props.$big ? "40px" : "31px"};
     font-weight: 700;
     font-style: normal;
     font-family: Inter;
@@ -117,18 +174,19 @@ export const MethodsContainer = styled.div`
 
 export const LearningMethodText = styled.div`
     background-color: #fff;
-    width: 400px;
-    height: 105.475px;
+    width: 600px;
+    height: 150px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 50px;
+    border-radius: 100px;
     color: #4D4D4D;
     font-family: Inter;
-    font-size: 62px;
+    font-size: 80px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
+    border: 1px solid #EBEBEB;
 `
 
 export const MethodsCardContainer = styled.div`
@@ -320,6 +378,69 @@ export const NumberItem = styled.div`
         border: none; 
     }
 `
+
+export const TeamContainer = styled.div`
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px; 
+`
+
+export const TeamCard = styled.div`
+    width: 600px;
+    height: 700px;
+    background-color: #ffffff94;
+    border-radius: 80px;
+    border: 8px solid #fff;
+`
+
+export const TeamCardNumber = styled.div`
+    color: #CCC;
+    font-family: Inter;
+    font-size: 62px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 20px 40px;
+`
+
+export const TeamCardBottom = styled.div`
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 100px;
+`
+
+export const NameInput = styled.input`
+    width: 80%;
+    height: 120px;
+    padding: 10px;
+    background-color: #E6E6E6;
+    border-radius: 100px;
+    border: none;
+    text-align: center;
+
+    color: #FFF;
+    font-family: Inter;
+    font-size: 41px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    &::placeholder {
+        color: #fff;
+    }
+    &:focus{
+        outline: none;
+    }
+`
+
+export const GameImg = styled.img`
+    width: 250px;
+    height: 250px;
+`
+
+
 
 
 
