@@ -256,17 +256,18 @@ export const ExperientialTrainingCardTopP = styled.div`
 export const ExperientialTrainingCard = styled.div`
     position: relative;
     display: flex;
+    background: #fff;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    border: 1px solid #ccc;
+    border: 1px solid #fff;
     border-radius: 60px;
     width: 700px; 
     height: 1000px; 
     overflow: hidden;
 
     &:hover {
-        border: 5px solid #00DA74;
+        border: 4px solid #00DA74;
         cursor: pointer;
     }
     &:hover ${ExperientialTrainingCardTop} {
@@ -287,6 +288,38 @@ export const FaceImg = styled.img`
     bottom: 170px;
 `
 
+export const PersonnelContainer = styled.div`
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 30px;
+    padding: 20px;
+`
+
+export const NumberItem = styled.div`
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 50px;
+
+    color: #666;
+    font-family: Inter;
+    font-size: 55px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    border: 5px solid #ccc;  
+
+    &:hover {
+        background-color: #00DA74;
+        color: #fff;
+        cursor: pointer;
+        border: none; 
+    }
+`
 
 
 
