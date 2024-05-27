@@ -20,7 +20,7 @@ function VideoTraining() {
         <MethodsContainer>
             <HeaderContainer>
                 <HeaderLeft>
-                    <HeaderLeftBox>동영상 교육</HeaderLeftBox>
+                    <HeaderLeftBox $this>동영상 교육</HeaderLeftBox>
                 </HeaderLeft>
                 <HeaderRight>
                     <HeaderRightText>CHANGJOIN</HeaderRightText>

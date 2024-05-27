@@ -9,9 +9,10 @@ import homeBtn from '../../assets/home-btn.png'
 import homeBtn_1 from '../../assets/home-btn-1.png'
 import next1 from '../../assets/next1.png'
 import next2 from '../../assets/next2.png'
-import { Link } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 
-function Footer4({allInputsFilled, handleNextStep}) {
+function Footer4({allInputsFilled, handleNextStep, number}) {
+    const navigate = useNavigate();
     const [isHovered1, setIsHovered1] = useState(false);
     const [isHovered2, setIsHovered2] = useState(false);
     const [isHovered3, setIsHovered3] = useState(false);
@@ -37,11 +38,15 @@ function Footer4({allInputsFilled, handleNextStep}) {
         setIsHovered3(false)
     }
 
+    const handleClick = (number) => {
+        navigate('/experience-mode', { state: { number } });
+    };
+
     return (
         <FooterContainer>
             <img className='left-img' src={homeIcon} alt="" />
             <FooterCenter>
-                <Link to={"/aaa"} style={{textDecoration: "none"}}><FooterCenterBtn1>건너뛰기 <img src={next1} alt="" /></FooterCenterBtn1></Link>
+                <FooterCenterBtn1 onClick={() => handleClick(number)}>건너뛰기 <img src={next1} alt="" /></FooterCenterBtn1>
                 <FooterCenterBtn2
                     onClick={handleNextStep}
                     style={{
@@ -62,7 +67,6 @@ function Footer4({allInputsFilled, handleNextStep}) {
                         src={isHovered3 ? homeBtn_1 : homeBtn}
                         alt="Power Button"
                     />
-                    
                 </div>
                 <div
                     onMouseEnter={handleMouseEnter1}

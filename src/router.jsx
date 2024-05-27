@@ -6,6 +6,7 @@ import VideoTraining from './components/methods/videoTraining'
 import ExperientialTraining from './components/methods/experientialTraining'
 import Personnel from './components/team/personnel'
 import Team from './components/team/team'
+import Mode from './components/team/experienceMode'
 
 function RouterComponent() {
     return (
@@ -17,6 +18,7 @@ function RouterComponent() {
                 <Route path="/experiential-training" element={<ExperientialTraining/>} />
                 <Route path="/personnel" element={<Personnel/>} />
                 <Route path="/team" element={<Team/>} />
+                <Route path="/experience-mode" element={<Mode/>} />
             </Routes>
         </div>
     )

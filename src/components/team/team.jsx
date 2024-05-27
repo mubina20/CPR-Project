@@ -68,9 +68,10 @@ function Team() {
                 name,
                 image: teamImages[i]
             }));
-            navigate('/welcome', { state: { data } });
+            navigate('/experience-mode', { state: { data, number } });
         }
     };
+    
 
     return (
         <MethodsContainer>
@@ -117,7 +118,7 @@ function Team() {
                 })}
             </TeamContainer>
             
-            <Footer4 allInputsFilled={allInputsFilled} handleNextStep={handleNextStep}/>
+            <Footer4 allInputsFilled={allInputsFilled} handleNextStep={handleNextStep} number={number}/>
         </MethodsContainer>
     );
 }

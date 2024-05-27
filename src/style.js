@@ -440,6 +440,26 @@ export const GameImg = styled.img`
     height: 250px;
 `
 
+export const ModeContainer = styled.div`
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+`
+
+export const ModeCard = styled.div`
+    width: 768px;
+    height: 284px;
+    background: #fff;
+    border-radius: 50px;
+    overflow: hidden;
+`
+
+export const ModeCardTop = styled.div`
+    height: 76px;
+    background: #fff;
+`
+
+
 
 
 

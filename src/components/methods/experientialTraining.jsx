@@ -13,7 +13,7 @@ function ExperientialTraining() {
         <MethodsContainer>
             <HeaderContainer>
                 <HeaderLeft>
-                    <HeaderLeftBox>체험훈련</HeaderLeftBox>
+                    <HeaderLeftBox $this>체험훈련</HeaderLeftBox>
                 </HeaderLeft>
                 <HeaderRight>
                     <HeaderRightText>CHANGJOIN</HeaderRightText>
