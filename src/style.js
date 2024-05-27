@@ -13,7 +13,7 @@ export const HomeContainer = styled.div`
 
 export const FooterContainer = styled.div`
     width: 100%;
-    position: absolute;
+    position: fixed;
     bottom: 60px;
     display: flex;
     margin: 0 50px;
@@ -163,8 +163,12 @@ export const HeaderRightText = styled.div`
 `
 
 export const MethodsContainer = styled.div`
-    background: url(${bgImg}) 0px 0px / 100% 100% no-repeat;
-    height: 100vh;
+    background: url(${bgImg});
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -244,16 +248,6 @@ export const VideoTrainingCardsContainer = styled.div`
     gap: 60px; 
 `
 
-export const VideoTrainingCard = styled.div`
-    position: relative;
-    width: 450px;
-    height: 450px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-`
-
 export const VideoTrainingCardTitle = styled.div`
     position: absolute;
     width: 240px;
@@ -269,19 +263,44 @@ export const VideoTrainingCardTitle = styled.div`
     line-height: normal;
 `
 
-export const CardImg = styled.img`
-    width: 100%;
-    transition: transform 0.3s ease;
+export const VideoTrainingCard = styled.div`
+    position: relative;
+    width: 450px;
+    height: 450px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+
     &:hover {
-        content: url(${props => props.hoverSrc});
         transform: scale(1.1);
         cursor: pointer;
     }
-    &:hover + ${VideoTrainingCardTitle} {
-        color: #fff;
-        cursor: pointer;
+    &:hover {
+        .text {
+            color: white;
+        }
     }
-`
+
+    &:hover img {
+        opacity: 0;
+    }
+
+    &:hover .hover-img {
+        opacity: 1;
+    }
+`;
+
+export const CardImg = styled.img`
+    width: 100%;
+    transition: opacity 0.3s ease-in-out;
+
+    &.hover-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+    }
+`;
+
 
 export const ExperientialTrainingCardTop = styled.div`
     width: 100%;
