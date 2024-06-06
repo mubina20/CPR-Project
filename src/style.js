@@ -64,7 +64,6 @@ export const FooterCenterBtn2 = styled.div`
     width: 230px;
     height: 75px;
     border-radius: 50px;
-    /* background: linear-gradient(276deg, #fff 36.41%, #e7e8e9 88%); */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -206,7 +205,8 @@ export const MethodsCardImgBg = styled.div`
     z-index: 122;
     top: 0;
     display: none;
-`;
+`
+
 export const MethodsCardBottomBox = styled.div`
     position: absolute;
     width: 100%;
@@ -287,7 +287,7 @@ export const VideoTrainingCard = styled.div`
     &:hover .hover-img {
         opacity: 1;
     }
-`;
+`
 
 export const CardImg = styled.img`
     width: 100%;
@@ -299,8 +299,7 @@ export const CardImg = styled.img`
         left: 0;
         opacity: 0;
     }
-`;
-
+`
 
 export const ExperientialTrainingCardTop = styled.div`
     width: 100%;
@@ -337,7 +336,7 @@ export const ExperientialTrainingCard = styled.div`
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    border: 1px solid #fff;
+    border: 4px solid #fff;
     border-radius: 60px;
     width: 700px; 
     height: 1000px; 
@@ -460,23 +459,189 @@ export const GameImg = styled.img`
 `
 
 export const ModeContainer = styled.div`
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 100px;
+    display: flex;
+    gap: 40px;
 `
 
 export const ModeCard = styled.div`
-    width: 768px;
-    height: 284px;
-    background: #fff;
+    height: auto;
+    background: #ffffff0f;
     border-radius: 50px;
+    border: 5px solid #fff;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+`
+
+export const ModeLeftRight = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
 `
 
 export const ModeCardTop = styled.div`
-    height: 76px;
+    height: 80px;
+    width: 100%;
     background: #fff;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    
+    color: #646464;
+    font-family: Inter;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+
+    img{
+        margin-left: 40px;
+        width: 40px;
+        height: 40px;
+    }
 `
+
+export const ModeCardBottom = styled.div`
+    display: flex;
+    align-items: center;
+    gap: ${(props) => props.$timeCard ? "25px" : "90px"};
+    padding: 50px 50px;
+`
+
+export const ExperienceMode = styled.div`
+    width: ${(props) => props.$big ? "520px" : "310px"};
+    height: 125px;
+    background: ${props => props.selected ? '#00DA74' : '#ffffff87'};
+    border: 8px solid ${props => props.selected ? '#00DA74' : '#fff'};
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    color: ${props => props.selected ? '#fff' : '4D4D4D'};
+    font-family: Inter;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+
+    &:hover{
+        background: #00DA74;
+        color: #fff;
+        cursor: pointer;
+        border: 8px solid #00DA74;
+    }
+`
+
+export const ExperienceBackground = styled.div`
+    width: 270px;
+    height: 145px;
+    background: ${props => props.selected ? '#00DA74' : '#ffffff87'};
+    border: 8px solid ${props => props.selected ? '#00DA74' : '#fff'};
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    color: ${props => props.selected ? '#fff' : '#646464'};
+    font-family: Inter;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    img{
+        width: auto;
+        height: 90px;
+        content: url(${props => props.selected ? props.hoverImg : props.img});
+    }
+
+    &:hover {
+        background: #00DA74;
+        color: #fff;
+        border: 8px solid #00DA74;
+        cursor: pointer;
+        img {
+            content: url(${props => props.hoverImg});
+        }
+    }
+`
+
+export const ExperienceBackgroundBottom = styled.div`
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 50px 50px;
+`
+
+export const ExperienceTime = styled.div`
+    color: #646464;
+    font-family: Inter;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+    margin-bottom: 20px;
+`
+
+export const ExperienceTimeCard = styled.div`
+    background-color: ${props => props.selected ? '#00DA74' : '#ffffff87'};
+    width: 250px;
+    height: 300px;
+    border: 8px solid ${props => props.selected ? '#00DA74' : '#fff'};
+    border-radius: 30px;
+    margin: 9px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    color: ${props => props.selected ? '#fff' : '#646464'};
+    font-family: Inter;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    ${props => props.selected && `
+        ${ExperienceTime} {
+            color: #fff;
+        }
+    `}
+
+    &:hover{
+        background: #00DA74;
+        border: 8px solid #00DA74;
+        color: #fff;
+        cursor: pointer;
+
+        ${ExperienceTime} {
+            color: #fff;
+        }
+    }
+`
+
+export const SelectedModeCard = styled(ModeCard)`
+    background-color: ${props => props.selected ? '#00DA74' : 'transparent'};
+    color: ${props => props.selected ? '#fff' : '#000'};
+`
+
+export const ExperienceModeOption = styled(ExperienceMode)`
+    background-color: ${props => props.selected ? '#00DA74' : 'transparent'};
+    color: ${props => props.selected ? '#fff' : '#000'};
+    cursor: pointer;
+
+    &:hover {
+        background-color: #00DA74;
+        color: #fff;
+    }
+`
+
+
+
 
 
 
